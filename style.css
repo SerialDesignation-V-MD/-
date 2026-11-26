@@ -1,0 +1,46 @@
+header,
+.header {
+    background-color: #7b00ff;
+    color: #7b00ff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250 px;
+    background-color: rgb(136, 32, 184);
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 15px
+}
+
+.sidebar a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  display: block;
+}
+
+.sidebar a:hover {
+  color: #7b00ff;
+}
+
+.content {
+  flex: 1;
+  padding: 30px;
+}
