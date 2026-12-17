@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Портфолио студента</title>
+        <link rel="stylesheet" href="css/style.css">
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    </head>
+    <body>
+
+        <div class="layout">
+           
+            <aside class="sidebar">
+                 <a href="style.css" class="logo">
+                    <img src="img/logo.png" alt="логотип сайта" >
+                </a>
+                <nav>
+                    <ul class="menu">
+                        <li>
+                            <a href="#dashboard">
+                                <img src="img/dashboard.svg" alt="" class="icon">
+                                <span>Dashboard</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#paymentinfo">
+                                <img src="img/cash.svg" alt="" class="Icon">
+                                <span>Payment info</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#registration">
+                                <img src="img/pencil.svg" alt="" class="Icon">
+                                <span>Registration</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#courses">
+                                <img src="img/notebook.svg" alt="" class="Icon">
+                                <span>Courses</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#dropsemester">
+                                <img src="img/document-x.svg" alt="" class="Icon">
+                                <span>Drop Semester</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#result">
+                                <img src="img/equal-circle.svg" alt="" class="Icon">
+                                <span>Result</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#notice">
+                                <img src="img/annotation.svg" alt="" class="Icon">
+                                <span>Notice</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#schedule">
+                                <img src="img/contacts-alt.svg" alt="" class="Icon">
+                                <span>Schedule</span>
+                            </a>
+                        </li>
+
+                        <a href="/logout" class="logout-btn">
+                            <img src="img/logout.svg" alt="" class="icon">
+                            <span>Logout</span>
+                        </a>
+                    </ul>
+                </nav>
+            </aside>
+            <section class="content">
+                <div class="search-bar">
+                    <form action="/search" method="get">
+                        <input type="search" name="q" placeholder="Search..." aria-label="search">
+                    </form>
+                    <div class="persona">
+                        <img src="img/avatar.png" alt="">
+                        <div>
+                            <h3>John</h3>
+                            <p>3rd year</p>
+                        </div>
+                    </div>
+                </div>
+                <div  class="banner">
+                    <p>September 4, 2023</p>
+                    <h1>Welcome back, John!</h1>
+                    <p>Always stay updated in your student portal</p>
+                </div>
+
+                <div class="page-wrapper">
+                    <div>
+
+                        <div class="top-row">
+                            <h2>Finanace</h2>
+                            <div class="card" style="width: 18rem;">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa8yjtpaGCLahAz5cdyzhrvdhOWt8fAlv0u7fbCvmiuw&s=10" alt="монеттттыыыы" width="120" height="120">
+                                <div class="class-body">
+                                    <h3 class="card-title">$10 000</h3>
+                                    <p class="card-text">Total payable</p>
+                                </div>
+                            </div>
+
+                            <div class="card" style="width: 18rem;">
+                                <img src="https://free-png.ru/wp-content/uploads/2022/01/free-png.ru-104.png" alt="монеттттыыыы" width="120" height="120">
+                                <div class="class-body">
+                                    <h3 class="card-title">$5 000</h3>
+                                    <p class="card-text">Total paid</p>
+                                </div>
+                            </div>  
+
+                            <div class="card" style="width: 18rem;">
+                                <img src="https://pngicon.net/file/uploads/moneti-256x238.png" alt="монеттттыыыы" width="120" height="120">
+                                <div class="class-body">
+                                    <h3 class="card-title">$300</h3>
+                                    <p class="card-text">Others</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bottom-row">
+                            <h2>Enrolled courses</h2>
+                            <h2 href="#" class="btn">See all</h2>
+                            <div class="card" style="width: 18rem;">
+                                <img src="https://i.pinimg.com/736x/8b/ed/07/8bed07b0525de6c40cec2fd811fa783c.jpg" alt="ноут" width="160" height="160">
+                                <div class="class-body">
+                                    <h3 class="card-title">Object orinted programming</h3>
+                                    <a href="#" class="btn">View</a>
+                                </div>
+                            </div>
+
+                            <div class="card" style="width: 18rem;">
+                                <img src="https://cdn-icons-png.flaticon.com/512/4206/4206228.png" alt="диаграммы" width="160" height="160">
+                                <div class="class-body">
+                                    <h3 class="card-title">Fundamentals of database systems</h3>
+                                    <a href="#" class="btn">View</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div>
+
+                        <h2>Course Intructors</h2>
+                        <div class="pfp-row">
+                            <img src="img/womanava.svg" alt="аватарка" class="pfp">
+                            <img src="img/womananotherava.svg" alt="аватарка" class="pfp">
+                            <img src="img/manava.svg" alt="аватарка" class="pfp">
+                        </div>    
+
+                        <div class="box">
+                            <h2>Daily notice</h2>
+                            <h2 href="#" class="btn-right">See all</h2>
+                        </div>
+                            <div class="card" style="width: 18rem;">
+                                <div class="body">
+                                    <h3 class="card-title">Prelim payment due</h3>
+                                    <p class="card-text">Sorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                    <a href="#" class="btn">See more</a>
+
+                                    <h3 class="card-title">Exam schedule</h3>
+                                    <p class="card-text">Norem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliqued odio mattis.</p>
+                                    <a href="#" class="btn">See more</a>
+                                </div>
+                            </div>
+
+                    </div>
+                </div>
+            </section>
+        </div>
+            
+    </body>
+</html>
